@@ -1,0 +1,6 @@
+{
+  "name": "AuraFX",
+  "description": "Professional motion graphics and visual effects studio with multi-track layers, keyframing, VFX filters, and curve editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
